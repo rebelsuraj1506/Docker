@@ -1,0 +1,6 @@
+The first number is 10.
+The first number is 10.
+We need 5 apples and 3 bananas.
+Total cost: 150 dollars.
+More items: 2 big boxes and 4 small ones.
+End of list.
